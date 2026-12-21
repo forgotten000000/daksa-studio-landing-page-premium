@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daksa Studio — Pricelist & Online Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">📸</div>
+      <h1>DAKSA STUDIO</h1>
+      <p class="sub">Self Photo • Profile • Passport • Yearbook</p>
+      <div class="pill"><span class="dot"></span> Buka Setiap Hari: 10.00 – 22.00 WIB</div>
+    </header>
+
+    <div class="sec-title"><span>✦</span> Katalog Pricelist & Background</div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="bukaTab(this, 'kat1')">1. Basic Studio</button>
+      <button class="tab-btn" onclick="bukaTab(this, 'kat2')">2. Profile & Passport</button>
+      <button class="tab-btn" onclick="bukaTab(this, 'kat3')">3. Y2K Yearbook</button>
+      <button class="tab-btn" onclick="bukaTab(this, 'kat4')">4. Identity Pas Photo</button>
+      <button class="tab-btn" onclick="bukaTab(this, 'kat5')">5. Request Frame</button>
+      <button class="tab-btn" onclick="bukaTab(this, 'kat6')">6. Extra Additional</button>
+    </div>
+
+    <!-- KATEGORI 1: BASIC STUDIO -->
+    <div id="kat1" class="kat-panel active">
+      <div class="ringkasan-box">
+        <strong>Ringkasan Harga Basic Studio:</strong><br>
+        • <strong>Couple (50k):</strong> 1–2 org, 15 mnt, 2 print 4R + all softcopy<br>
+        • <strong>Bestie (100k):</strong> 3–5 org, 15 mnt, 3–4 print 4R + all softcopy<br>
+        • <strong>Group (200k):</strong> 6–8 org, 30 mnt, personal print 4R + all softcopy
+      </div>
+      <div class="poster-card"><img src="1. BASIC STUDIO/1. BASIC SELF PHOTO_.png"><div class="poster-cap">Basic Selfphoto Studio</div></div>
+      <div class="poster-card"><img src="1. BASIC STUDIO/2. BACKGROUND TERSEDIA.png"><div class="poster-cap">Background: Grey, White, Mocca</div></div>
+      <div class="poster-card"><img src="1. BASIC STUDIO/3. PACKAGE HARGA.png"><div class="poster-cap">Package Harga Basic Studio</div></div>
+    </div>
+
+    <!-- KATEGORI 2: PROFILE & PASSPORT -->
+    <div id="kat2" class="kat-panel">
+      <div class="ringkasan-box">
+        <strong>Ringkasan Harga Profile & Passport:</strong><br>
+        • <strong>Self Photo Profil (70k):</strong> 1–2 org, 2 bg, 10 mnt, print 4R + softcopy<br>
+        • <strong>Solo Passport (85k):</strong> 1 org, 2 bg, 10 mnt, print 4R + passport book<br>
+        • <strong>Couple Passport (150k):</strong> 2 org, 2 bg, 15 mnt, 2 print 4R + 2 passport book
+      </div>
+      <div class="poster-card"><img src="2. PROFILE & PASSPORT/1. PASSPORT.jpg"><div class="poster-cap">Self Photo Passport</div></div>
+      <div class="poster-card"><img src="2. PROFILE & PASSPORT/2. FOTO PROFILE.jpg"><div class="poster-cap">Self Photo Profil</div></div>
+      <div class="poster-card"><img src="2. PROFILE & PASSPORT/3. BACKGROUND I.jpg"><div class="poster-cap">Pilihan Background I</div></div>
+      <div class="poster-card"><img src="2. PROFILE & PASSPORT/4. BACKGROUND II.jpg"><div class="poster-cap">Pilihan Background II</div></div>
+    </div>
+
+    <!-- KATEGORI 3: Y2K YEARBOOK -->
+    <div id="kat3" class="kat-panel">
+      <div class="ringkasan-box">
+        <strong>Ringkasan Harga Y2K Yearbook:</strong><br>
+        • <strong>Couple (60k):</strong> 1–2 org, 15 mnt, print out 4R + all softcopy<br>
+        • <strong>Bestie (120k):</strong> 3–5 org, 15 mnt, 3 print out 4R + all softcopy
+      </div>
+      <div class="poster-card"><img src="3. Y2K YEARBOOK/1. BACKGROUND Y2K.png"><div class="poster-cap">Background Y2K Yearbook</div></div>
+      <div class="poster-card"><img src="3. Y2K YEARBOOK/2. PRICELIST.png"><div class="poster-cap">Pricelist Y2K Yearbook</div></div>
+    </div><!-- KATEGORI 4: IDENTITY PAS PHOTO -->
+    <div id="kat4" class="kat-panel">
+      <div class="ringkasan-box">
+        <strong>Ringkasan Harga Identity Pas Photo:</strong><br>
+        • <strong>Solopas (40k):</strong> 1 org, 5 mnt, free edit + cetak 2x3, 3x4, 4x6<br>
+        • <strong>Couplepas (70k):</strong> 2 org, 10 mnt, free edit + cetak 2x3, 3x4, 4x6<br>
+        • <strong>Weddingpas (100k):</strong> 2 org, 15 mnt, bg biru + 2 print 4R + pas foto
+      </div>
+      <div class="poster-card"><img src="4. IDENTITY PAS PHOTO/1. IDENTITY.jpg"><div class="poster-cap">Identity Self Pass Photo</div></div>
+      <div class="poster-card"><img src="4. IDENTITY PAS PHOTO/2. PRICELIST.jpg"><div class="poster-cap">Pricelist Solopas & Couplepas</div></div>
+      <div class="poster-card"><img src="4. IDENTITY PAS PHOTO/3. PRICELIST.jpg"><div class="poster-cap">Pricelist Weddingpas</div></div>
+    </div>
+
+    <!-- KATEGORI 5: REQUEST FRAME -->
+    <div id="kat5" class="kat-panel">
+      <div class="ringkasan-box">
+        <strong>Ringkasan Harga Custom Frame (Belum Termasuk Sesi Foto):</strong><br>
+        • <strong>Design Sendiri (35k):</strong> Ukuran 1200x1800 px (4R), free 1 print 4R<br>
+        • <strong>Design oleh Team (50k):</strong> Max H-4, free revisi 3x + 1 print 4R
+      </div>
+      <div class="poster-card"><img src="5. REQUEST FRAME/1.COVER.JPG"><div class="poster-cap">Special Custom Frame</div></div>
+      <div class="poster-card"><img src="5. REQUEST FRAME/2. PACKAGE.jpg"><div class="poster-cap">Syarat & Ketentuan (Design Team)</div></div>
+      <div class="poster-card"><img src="5. REQUEST FRAME/3. PACKAGE.jpg"><div class="poster-cap">Syarat & Ketentuan (Design Sendiri)</div></div>
+    </div>
+
+    <!-- KATEGORI 6: EXTRA ADDITIONAL -->
+    <div id="kat6" class="kat-panel">
+      <div class="ringkasan-box">
+        <strong>Extra Additional & New Frame:</strong><br>
+        • <strong>Newspaper Frame (50k)</strong> • <strong>Add Person Basic (35k)</strong><br>
+        • <strong>Extra Time 5 Mnt (10k–15k)</strong> • <strong>Print Out (10k–20k)</strong>
+      </div>
+      <div class="poster-card"><img src="EXTRA ADDITIONAL/NEW PAPER.jpg"><div class="poster-cap">Newspaper Frame (50k)</div></div>
+      <div class="poster-card"><img src="EXTRA ADDITIONAL/PRICELIST.jpg"><div class="poster-cap">Daftar Harga Extra Additional</div></div>
+    </div>
+
+    <!-- KALENDER BOOKING OTOMATIS -->
+    <div class="box" id="kalender-area">
+      <div class="sec-title"><span>📅</span> Jadwal Tersedia (Real-Time)</div>
+      <p style="font-size: 12.5px; color: #9ca3af; line-height: 1.5;">
+        Jam operasional <strong>10.00 – 22.00 WIB</strong>. Pilih tanggal & jam yang masih kosong di bawah untuk langsung mengunci jadwal:
+      </p>
+      <div class="cal-wrap">
+        <iframe src="https://calendar.app.google/RiXb5eynzP9rqKG27"></iframe>
+      </div>
+    </div>
+
+    <footer>© 2026 Daksa Studio • Powered by Soulmate Web Studio</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
